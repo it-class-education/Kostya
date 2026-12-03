@@ -1,0 +1,205 @@
+body {
+    background-color: #CD5C5C;
+    font-family: Georgia, serif;
+    padding-top: 35px;
+}
+.museum-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #F08080;
+    padding: 5px;
+    z-index: 1000;
+}
+.museum_img {
+    object-fit: cover;
+    border: 3px solid #5b163e;
+    border-radius: 8px;
+}
+.logo {
+    color: #5b163e;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.navigation {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.navigation a {
+    color: #5b163e;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 15px;
+    border: 2px solid #5b163e;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.navigation a:hover {
+    background-color: #f8b4a9;
+    color: white;
+    border-color: white;
+}
+.index_text {
+    text-align: center;
+    padding: 20px;
+}
+.index_text h1 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.basic_text {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.index_photo {
+    text-align: center;
+
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: white;
+    color: black;
+    margin-top: 10px;
+}
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+.exhibits-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+.exhibits-section h1 {
+    font-size: 30px;
+    color: #FFFAFA;
+    margin-bottom: 15px;
+}
+.exhibits-description {
+    font-size: 16px;
+    margin-bottom: 30px;
+	color: white;
+}
+.exhibits-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.exhibit-card {
+    width: 260px;
+    background-color: #FFFAFA;
+    color: black;
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+}
+.exhibit-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid black;
+}
+.exhibit-card h2 {
+    font-size: 19px;
+    margin: 12px 0;
+}
+.exhibit-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+.contacts-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+.contacts-section h1 {
+    color: #FFFAFA;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.contacts-description {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.contacts-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 35px;
+}
+.contact-card {
+    width: 300px;
+    padding: 20px;
+    background-color: #FFFAFA;
+    color: black;
+    border: 2px solid #5b163e;
+    border-radius: 8px;
+}
+.contact-card h2 {
+    color: #5b163e;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.contact-card p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+.about_section{
+	text-align: center;
+	color: white;
+}
+.quote {
+	color: white;
+}
+.gallery-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+.gallery-section h1 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+.gallery-description {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: white
+}
+.gallery-container {
+    max-width: 1000px;
+    margin: 0 auto 35px;
+}
+.gallery-photo {
+    margin-bottom: 30px;
+}
+.gallery-photo img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border: 3px solid #5b163e;
+    border-radius: 8px;
+}
+.gallery-photo p {
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+}
+.about_museum_photo {
+    object-fit: cover;
+    border: 3px solid #5b163e;
+    border-radius: 8px;
+}
